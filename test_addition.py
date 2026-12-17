@@ -1,7 +1,10 @@
 import unittest
-from adition import a,b
-class TestAdddition(uinttest.testcase):
-	def test_sum(self):
-		self.assertEqual(a+b,30)
-if__name__=="main__":
-	unittest.main()
+from main import add
+
+class TestAddition(unittest.TestCase):
+
+    def test_addition(self):
+        self.assertEqual(add(2, 3), 5)
+
+if __name__ == "__main__":
+    unittest.main()
